@@ -1,0 +1,17 @@
+Brainstorm:
+
+Looks like a stripped down version of [Kademelia](http://www.scs.stanford.edu/~dm/home/papers/kpos.pdf) would work. We wouldn't need all the Kademelia rpcs. STORE or FIND-VALUE can be dropped just PING and FIND-NODE are needed. Ping could include verification.
+
+A new rpc, INTRODUCE, may be necessary for NAT hole punching.
+
+There is something called KAD ICE (go library?). ICE is a NAT thing, it has it's own RFC.
+
+TLS and/or DTLS look like acceptable transport options.
+
+It would be real nice if we could be agnostic of low level transport. Perhaps wrawl could even work over BLE, NFC, USPS.
+
+Wrawl nodes should be able to proxy for each other. This means a node id might have multiple valid addresses. This gets us around firewalls across transport type boundaries such as IPV6 to BLE.
+
+If Wrawl nodes can proxy for each other, how do we prevent cyclical proxies?
+
+[Discover](https://github.com/tristanls/discover) is a js library with many similarities to wrawl.
