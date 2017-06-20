@@ -15,3 +15,9 @@ Wrawl nodes should be able to proxy for each other. This means a node id might h
 If Wrawl nodes can proxy for each other, how do we prevent cyclical proxies?
 
 [Discover](https://github.com/tristanls/discover) is a js library with many similarities to wrawl.
+
+[Kademlia implementation in js](https://github.com/nikhilm/kademlia)
+
+[js-libp2p-swarm](https://github.com/libp2p/js-libp2p-swarm) abstracts transport.
+
+[https://github.com/libp2p/interface-connection](https://github.com/libp2p/interface-connection)
