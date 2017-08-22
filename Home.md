@@ -23,3 +23,5 @@ If Wrawl nodes can proxy for each other, how do we prevent cyclical proxies?
 [https://github.com/libp2p/interface-connection](https://github.com/libp2p/interface-connection)
 
 Look through [awesome-peer-to-peer](https://github.com/kgryte/awesome-peer-to-peer) to see if wrawl already exists by a different name.
+
+Similar: [https://github.com/cjdelisle/cjdns](https://github.com/cjdelisle/cjdns) [https://en.wikipedia.org/wiki/Cjdns](https://en.wikipedia.org/wiki/Cjdns)
